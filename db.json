@@ -1,0 +1,11 @@
+{
+  "patientDetails": [
+    {
+      "fullName": "asdfghjk",
+      "dept": "cardio",
+      "age": "34",
+      "bill": "3400",
+      "id": 1
+    }
+  ]
+}
